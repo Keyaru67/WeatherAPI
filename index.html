@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landscape Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1 class="title">Weather Dashboard</h1>
+      <p class="subtitle">Current weather insights • RealFeel, Humidity, Wind & Air Quality</p>
+    </header>
+
+    <section class="search">
+      <div class="search-inner">
+        <input id="cityInput" type="text" placeholder="Enter city" />
+        <button id="searchBtn" class="btn">Search</button>
+      </div>
+      <div id="errorMessage" class="error"></div>
+    </section>
+
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+    </div>
+
+    <section id="results" class="results hidden">
+      <article id="weatherCard" class="card-landscape">
+        <div class="card-header">
+          <h2 id="cityName">—</h2>
+          <p id="time">—</p>
+          <p id="weather">—</p>
+          <img id="weatherIcon" alt="Weather icon" src="" class="main-icon"/>
+        </div>
+
+        <div class="card-metrics">
+          <div class="metric"><i class="fas fa-thermometer-half"></i><p>Temp</p><p id="temperature">—°C</p></div>
+          <div class="metric"><i class="fas fa-temperature-high"></i><p>RealFeel</p><p id="feelsLike">—°C</p></div>
+          <div class="metric"><i class="fas fa-tint"></i><p>Humidity</p><p id="humidity">—%</p></div>
+          <div class="metric"><i class="fas fa-wind"></i><p>Wind</p><p id="wind">— m/s</p></div>
+          <div class="metric"><i class="fas fa-wind"></i><p>Wind Gusts</p><p id="windGust">— m/s</p></div>
+          <div class="metric"><i class="fas fa-smog"></i><p>Air Quality</p><p id="airQuality">—</p></div>
+        </div>
+
+        <button id="unitToggle" class="btn btn-small">Switch to °F</button>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
